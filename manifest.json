@@ -1,6 +1,24 @@
-{"name":"O Chrónos Mou","short_name":"Chrónos Mou","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0a1530","theme_color":"#0a1530",
-"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}],
-"shortcuts":[{"name":"Prueba de realidad +1","short_name":"Realidad","url":"./?a=rc","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
-{"name":"Agregar imprevisto","short_name":"Imprevisto","url":"./?a=imp","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
-{"name":"Nota rápida","short_name":"Nota","url":"./?a=nota","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
-{"name":"Panel rápido","short_name":"Panel","url":"./?v=rapido","icons":[{"src":"icon-192.png","sizes":"192x192"}]}]}
+{
+ "name": "O Chrónos Mou",
+ "short_name": "Chrónos Mou",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0a1530",
+ "theme_color": "#0a1530",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
